@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Renae Bennett
 
-<!--
-**RenaeBennett/RenaeBennett** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Brand strategist, project manager and community events coordinator based in Birmingham, Alabama. I run **True North Branding**, a consultancy for brand identity, content strategy and client experience.
 
-Here are some ideas to get you started:
+I start with a real problem, then use AI as a design and build partner to solve it. These projects show both: why each tool should exist, and how it was made.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Projects
+
+### Community Events Hub
+
+A concept dashboard for community outreach teams: events, budget, overdue follow-ups, partner check-ins and suggested events on one page.
+
+- **The problem:** as an events coordinator, I saw the team retyping event data from the CRM into spreadsheets, tracking card spend by hand and chasing post-event follow-ups.
+- **What I built:** a working browser demo with fictional data, a three-step reminder escalation, budget tracking with over-limit flags, CSV export, and 20 automated browser tests.
+- **Built with:** Claude (Anthropic) as development collaborator; HTML, CSS and JavaScript; Playwright for testing.
+
+[Live demo](https://renaebennett.github.io/community-events-hub/) · [Repository](https://github.com/RenaeBennett/community-events-hub)
+
+<img src="images/events-hub-desktop.jpg" alt="Community Events Hub dashboard showing monthly goal progress, summary numbers, an events table and suggested events" width="720">
+
+---
+
+### North House Studio: client website
+
+A website for an interior architecture and spatial design studio. Tagline: *"Timeless spaces, meaningful living."*
+
+- **The client:** a studio that designs how spaces feel, not just how they look, across residential, short-term rental, hospitality and community spaces.
+- **My role:** project lead for a True North Branding client. I shaped the concept, services structure and messaging, and guided the design from first draft to live site.
+- **How it was made:**
+  1. **Concept and design in Claude.** I worked with Claude to create the visual direction, page layouts and service descriptions as a Claude artifact.
+  2. **Design refined in Figma.** The concept moved into Figma, where the full site was built out.
+  3. **Development with Cursor and Grok.** The site was developed with AI-assisted coding in Cursor and Grok.
+  4. **Hosting and domain.** It's hosted on Vercel, with the domain managed through Cloudflare.
+- **Design choices:** deep green and warm gold palette, serif headlines with spaced small capitals, arched image frames, and a calm, editorial layout that matches the studio's "designing a space well is designing human behavior" philosophy.
+
+[Visit northhousestudio.co](https://www.northhousestudio.co)
+
+<img src="images/north-house-home.jpg" alt="North House Studio homepage with the philosophy statement and three in-progress portfolio projects in arched frames" width="720">
+
+<img src="images/north-house-services.jpg" alt="North House Studio services page listing four services: residential interior architecture, short-term rental design, hospitality and community spaces, and renovation creative direction" width="720">
+
+<img src="images/north-house-inquire.jpg" alt="North House Studio inquiry form asking about the project and how the space should feel" width="720">
+
+---
+
+## How I work with AI
+
+- **Problem first.** I define who the tool or site serves and what it should change before building anything.
+- **AI as collaborator, not author.** I direct the strategy, content and decisions; AI speeds up design, code and testing.
+- **Honest about what works.** Demos say clearly what is functional and what is simulated, and nothing is claimed as working until it is tested.
+- **Privacy by default.** Work samples from real jobs are rebuilt with fictional data before they go public.
+
+## Contact
+
+Open to roles and fellowships in brand strategy, community engagement and AI-enabled operations. Connect with me on LinkedIn. <!-- Add your LinkedIn profile link here -->
