@@ -59,35 +59,16 @@ A website for an interior architecture and spatial design studio. Tagline: *"Tim
 
 ---
 
-### Boutwell Auditorium: Center Stage brand and Cultural Vibe Report
+### Center Stage: Boutwell Auditorium brand and newsletter
 
-A brand system and monthly newsletter for Boutwell Auditorium, the City of Birmingham's civic venue. Tagline: *"Welcome to where the city meets."*
+A brand system and the **Cultural Vibe Report**, a monthly newsletter I created from scratch for Boutwell Auditorium, the City of Birmingham's civic venue. Tagline: *"Welcome to where the city meets."*
 
-- **The problem:** Boutwell didn't have a newsletter. It needed a regular way to share its venues, partners and community moments with residents.
-- **What I built:** I built the newsletter from scratch and gave the venue a refreshed brand.
-  - **Center Stage** is the parent cultural brand.
-  - **Cultural Vibe Report** is the recurring newsletter it publishes.
-  - The structure follows the City's Magic City Spotlight model, so it stays consistent and compliant across email, social, print and event signage.
-- **Purpose:** to celebrate culture, community and connection through inclusive storytelling. It honors Birmingham's legacy while making room for new voices.
-- **Design choices:**
-  - **Orange:** a warm tangerine for community, energy and invitation.
-  - **Purple:** a soft royal purple for creativity, legacy and Black cultural expression.
-  - **Type:** a retro-influenced serif aligned with the City's editorial standards.
-  - **Imagery:** city skylines, landmarks and venue photography that make Center Stage feel like a gathering place.
-  - **Logo:** a crest that flexes from newsletters to badges, with the City of Birmingham logo kept in its supporting place.
-- **Tone:** family-friendly, community-centered and people-first. It reflects Birmingham's Black cultural heritage and welcomes newcomers, visitors and longtime residents.
-- **Built with:** Canva for the brand guide and newsletter layouts.
+- **What I built:** Center Stage as the parent cultural brand, modeled on the City's Magic City Spotlight, with a brand guide covering color meaning, typography, logo system and tone.
+- **Results:** each send reached about 67,000 subscribers, with open rates of 31.8% (February 2026) and 30.2% (April 2026).
 
-**Results**
+[Case study and brand guide](https://github.com/RenaeBennett/center-stage-branding)
 
-| Send | Recipients | Open rate | Click rate |
-|---|---|---|---|
-| Monthly Newsletter, Feb 2026 | 67,205 | 31.8% | 0.9% |
-| Boutwell April, Apr 2026 | 67,096 | 30.2% | 0.6% |
-
-<img src="images/boutwell-newsletter.jpg" alt="Cultural Vibe Report newsletter header: Marching Forward, A Birmingham Legacy, and a welcome message reading Welcome to where the city meets" width="420">
-
-<img src="images/boutwell-brand-guide.jpg" alt="Pages from the Center Stage brand guide: the cover, the brand architecture and color meaning page, a Center Stage title page, and a What's Happening Across the City page featuring Sloss Furnace and other venues" width="720">
+<img src="images/boutwell-newsletter.jpg" alt="Cultural Vibe Report newsletter header: Marching Forward, A Birmingham Legacy, and a welcome message reading Welcome to where the city meets" width="320">
 
 ---
 
