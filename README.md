@@ -65,6 +65,7 @@ A brand system and the **Cultural Vibe Report**, a monthly newsletter I created 
 
 - **What I built:** Center Stage as the parent cultural brand, modeled on the City's Magic City Spotlight, with a brand guide covering color meaning, typography, logo system and tone.
 - **Results:** each send reached about 67,000 subscribers, with open rates of 31.8% (February 2026) and 30.2% (April 2026).
+- **Built with:** Canva and Claude; sent through Constant Contact.
 
 [Case study and brand guide](https://github.com/RenaeBennett/center-stage-branding)
 
