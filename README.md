@@ -22,6 +22,20 @@ A concept dashboard for community outreach teams: events, budget, overdue follow
 
 ---
 
+### REVIVE: resident navigation CRM
+
+An interactive mock CRM built on **REVIVE**, a six-stage framework I created for a workforce initiative interview presentation: Receive, Evaluate, Venture, Install, Validate, Elevate.
+
+- **The problem:** residents referred to job training get lost between organizations. Referrals don't turn into enrollment, no one owns the handoff, and people drop out without anyone noticing.
+- **What I built:** a pipeline board by REVIVE stage, stage checklists that block skipped handoffs, barrier tracking routed to support partners, automatic follow-ups for stalled residents, and the deck's three metrics: intake to install rate, stall points and barrier resolution. Fictional coalition and data; 24 automated browser tests.
+- **Built with:** Claude (Anthropic) as development collaborator; HTML, CSS and JavaScript; Playwright for testing.
+
+[Live demo](https://renaebennett.github.io/revive-crm/) · [Repository](https://github.com/RenaeBennett/revive-crm) · [Strategy deck (PDF)](https://github.com/RenaeBennett/revive-crm/blob/main/docs/REVIVE-deck.pdf)
+
+<img src="images/revive-pipeline.jpg" alt="REVIVE CRM pipeline board with residents in six stage columns, stalled and barrier flags, and summary metrics" width="720">
+
+---
+
 ### North House Studio: client website
 
 A website for an interior architecture and spatial design studio. Tagline: *"Timeless spaces, meaningful living."*
