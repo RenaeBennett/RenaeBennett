@@ -52,6 +52,11 @@ A website for an interior architecture and spatial design studio. Tagline: *"Tim
 - **Honest about what works.** Demos say clearly what is functional and what is simulated, and nothing is claimed as working until it is tested.
 - **Privacy by default.** Work samples from real jobs are rebuilt with fictional data before they go public.
 
+## Professional Development
+
+- [AI Fluency: Framework and Foundations — Claude Academy](https://academy.claude.com/verify/f3efb2cfee158cbf90fb9768b5bd9e7e)
+- [Claude 101 — Claude Academy](https://academy.claude.com/verify/0a8cc07a6d3d57642b58f043b84030d0)
+
 ## Contact
 
-Open to roles and fellowships in brand strategy, community engagement and AI-enabled operations. Connect with me on LinkedIn. <!-- Add your LinkedIn profile link here -->
+Open to roles and fellowships in brand strategy, community engagement and AI-enabled operations. Connect with me on [LinkedIn](https://www.linkedin.com/in/renae-bennett-45506525b).
